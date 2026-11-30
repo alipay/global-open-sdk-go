@@ -4,7 +4,9 @@ import "github.com/alipay/global-open-sdk-go/com/alipay/api/model"
 
 type AlipayCreditNoteNotify struct {
 	AlipayNotify
-	NotifyId                   string                   `json:"notifyId,omitempty"`
+	// Legacy payload notification ID. Delivery deduplication uses outer envelope notify_id.
+	NotifyId string `json:"notifyId,omitempty"`
+	// Merchant-assigned creation request ID shared across lifecycle events. Use it for correlation, not delivery deduplication.
 	CreditNoteRequestId        string                   `json:"creditNoteRequestId,omitempty"`
 	CreditNoteNotificationType string                   `json:"creditNoteNotificationType,omitempty"`
 	CustomerId                 string                   `json:"customerId,omitempty"`
