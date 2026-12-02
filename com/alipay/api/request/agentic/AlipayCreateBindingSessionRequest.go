@@ -7,16 +7,17 @@ import (
 )
 
 type AlipayCreateBindingSessionRequest struct {
-	BindingRequestId string                      `json:"bindingRequestId,omitempty"`
-	UserLoginId      string                      `json:"userLoginId,omitempty"`
-	Agent            *model.AgenticAgentInfo     `json:"agent,omitempty"`
-	AuthorizeOnBind  *bool                       `json:"authorizeOnBind,omitempty"`
-	PaymentMethod    *model.AgenticPaymentMethod `json:"paymentMethod,omitempty"`
-	PurchaseType     string                      `json:"purchaseType,omitempty"`
-	Mandate          *model.AgenticMandate       `json:"mandate,omitempty"`
-	CountryCode      string                      `json:"countryCode,omitempty"`
-	RedirectUrl      string                      `json:"redirectUrl,omitempty"`
-	Env              *model.Env                  `json:"env,omitempty"`
+	BindingRequestId       string                             `json:"bindingRequestId,omitempty"`
+	UserLoginId            string                             `json:"userLoginId,omitempty"`
+	Agent                  *model.AgenticSessionAgentInfo     `json:"agent,omitempty"`
+	AuthorizeOnBind        *bool                              `json:"authorizeOnBind,omitempty"`
+	PaymentMethod          *model.AgenticBindingPaymentMethod `json:"paymentMethod,omitempty"`
+	PurchaseType           string                             `json:"purchaseType,omitempty"`
+	Mandate                *model.AgenticMandate              `json:"mandate,omitempty"`
+	RedirectUrl            string                             `json:"redirectUrl,omitempty"`
+	Env                    *model.AgenticSessionEnv           `json:"env,omitempty"`
+	UserRegion             string                             `json:"userRegion,omitempty"`
+	BindingNotificationUrl string                             `json:"bindingNotificationUrl,omitempty"`
 }
 
 func NewAlipayCreateBindingSessionRequest() (*request.AlipayRequest, *AlipayCreateBindingSessionRequest) {

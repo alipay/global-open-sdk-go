@@ -7,16 +7,17 @@ import (
 )
 
 type AlipayCreateAuthenticationSessionRequest struct {
-	AuthenticationRequestId string                      `json:"authenticationRequestId,omitempty"`
-	UserLoginId             string                      `json:"userLoginId,omitempty"`
-	Agent                   *model.AgenticAgentInfo     `json:"agent,omitempty"`
-	BindOnAuthorize         *bool                       `json:"bindOnAuthorize,omitempty"`
-	PaymentMethod           *model.AgenticPaymentMethod `json:"paymentMethod,omitempty"`
-	PurchaseType            string                      `json:"purchaseType,omitempty"`
-	Mandate                 *model.AgenticMandate       `json:"mandate,omitempty"`
-	CountryCode             string                      `json:"countryCode,omitempty"`
-	RedirectUrl             string                      `json:"redirectUrl,omitempty"`
-	Env                     *model.Env                  `json:"env,omitempty"`
+	AuthenticationRequestId       string                                `json:"authenticationRequestId,omitempty"`
+	UserLoginId                   string                                `json:"userLoginId,omitempty"`
+	Agent                         *model.AgenticAuthenticationAgentInfo `json:"agent,omitempty"`
+	BindOnAuthorize               *bool                                 `json:"bindOnAuthorize,omitempty"`
+	PaymentMethod                 *model.AgenticPaymentMethod           `json:"paymentMethod,omitempty"`
+	PurchaseType                  string                                `json:"purchaseType,omitempty"`
+	Mandate                       *model.AgenticMandate                 `json:"mandate,omitempty"`
+	RedirectUrl                   string                                `json:"redirectUrl,omitempty"`
+	Env                           *model.AgenticSessionEnv              `json:"env,omitempty"`
+	UserRegion                    string                                `json:"userRegion,omitempty"`
+	AuthenticationNotificationUrl string                                `json:"authenticationNotificationUrl,omitempty"`
 }
 
 func NewAlipayCreateAuthenticationSessionRequest() (*request.AlipayRequest, *AlipayCreateAuthenticationSessionRequest) {

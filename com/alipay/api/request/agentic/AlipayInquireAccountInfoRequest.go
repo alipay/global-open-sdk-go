@@ -7,10 +7,10 @@ import (
 )
 
 type AlipayInquireAccountInfoRequest struct {
-	RequestId   string                  `json:"requestId,omitempty"`
-	UserLoginId string                  `json:"userLoginId,omitempty"`
-	Agent       *model.AgenticAgentInfo `json:"agent,omitempty"`
-	Env         *model.Env              `json:"env,omitempty"`
+	RequestId   string                         `json:"requestId,omitempty"`
+	UserLoginId string                         `json:"userLoginId,omitempty"`
+	Agent       *model.AgenticAccountAgentInfo `json:"agent,omitempty"`
+	Env         *model.AgenticAccountEnv       `json:"env,omitempty"`
 }
 
 func NewAlipayInquireAccountInfoRequest() (*request.AlipayRequest, *AlipayInquireAccountInfoRequest) {

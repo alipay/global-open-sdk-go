@@ -7,13 +7,13 @@ import (
 )
 
 type AlipayInquirePaymentTokenRequest struct {
-	PaymentTokenRequestId string                      `json:"paymentTokenRequestId,omitempty"`
-	UserLoginId           string                      `json:"userLoginId,omitempty"`
-	Agent                 *model.AgenticAgentInfo     `json:"agent,omitempty"`
-	PaymentMethod         *model.AgenticPaymentMethod `json:"paymentMethod,omitempty"`
-	MandateId             string                      `json:"mandateId,omitempty"`
-	Metadata              string                      `json:"metadata,omitempty"`
-	Order                 *model.Order                `json:"order,omitempty"`
+	PaymentTokenRequestId string                         `json:"paymentTokenRequestId,omitempty"`
+	UserLoginId           string                         `json:"userLoginId,omitempty"`
+	Agent                 *model.AgenticSessionAgentInfo `json:"agent,omitempty"`
+	PaymentMethod         *model.AgenticPaymentMethod    `json:"paymentMethod,omitempty"`
+	MandateId             string                         `json:"mandateId,omitempty"`
+	Metadata              string                         `json:"metadata,omitempty"`
+	Order                 *model.AgenticTokenOrder       `json:"order,omitempty"`
 }
 
 func NewAlipayInquirePaymentTokenRequest() (*request.AlipayRequest, *AlipayInquirePaymentTokenRequest) {
