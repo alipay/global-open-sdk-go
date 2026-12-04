@@ -13,4 +13,5 @@ type Merchant struct {
 	AccountLastModified  *AccountLastModified `json:"accountLastModified,omitempty"`
 	MerchantUrl          string               `json:"merchantUrl,omitempty"`
 	MerchantCountryCode  string               `json:"merchantCountryCode,omitempty"`
+	MerchantRegion       string               `json:"merchantRegion,omitempty"`
 }
