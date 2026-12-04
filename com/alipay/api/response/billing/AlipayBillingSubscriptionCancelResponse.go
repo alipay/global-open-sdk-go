@@ -13,6 +13,7 @@ type AlipayBillingSubscriptionCancelResponse struct {
 	CanceledAt         string            `json:"canceledAt,omitempty"`
 	CancelAtPeriodEnd  bool              `json:"cancelAtPeriodEnd,omitempty"`
 	CreditNoteId       string            `json:"creditNoteId,omitempty"`
-	CreditNoteAmount   int64             `json:"creditNoteAmount,omitempty"`
+	CreditNoteAmount   string            `json:"creditNoteAmount,omitempty"`
 	CreditNoteCurrency string            `json:"creditNoteCurrency,omitempty"`
+	CreditNoteIds      []string          `json:"creditNoteIds,omitempty"`
 }
