@@ -12,6 +12,8 @@ type AlipayBillingSubscriptionCancelRequest struct {
 	CancellationReason  string                                              `json:"cancellationReason,omitempty"`
 	CancellationDetails *model.BillingSubscriptionCancelCancellationDetails `json:"cancellationDetails,omitempty"`
 	ProrationBehavior   string                                              `json:"prorationBehavior,omitempty"`
+	IsFullRefund        string                                              `json:"isFullRefund,omitempty"`
+	RefundAmount        *model.Amount                                       `json:"refundAmount,omitempty"`
 }
 
 func NewAlipayBillingSubscriptionCancelRequest() (*request.AlipayRequest, *AlipayBillingSubscriptionCancelRequest) {
