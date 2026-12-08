@@ -21,7 +21,7 @@ type {{classname}} struct {
 {{#vars}}
     {{#lambdas.skipResult}}
     {{#isPrimitiveType}}
-        {{name}} {{#lambdas.GOspecificList}} {{name}} | {{#isNullable}}{{#isString}}string{{/isString}}{{#isBoolean}}bool{{/isBoolean}}{{^isString}}{{^isBoolean}}{{{dataType}}}{{/isBoolean}}{{/isString}}{{/isNullable}}{{^isNullable}}{{{dataType}}}{{/isNullable}} | {{classname}} {{/lambdas.GOspecificList}} `json:"{{baseName}},omitempty"`
+        {{name}} {{#vendorExtensions.x-sdk-go-type}}{{{vendorExtensions.x-sdk-go-type}}}{{/vendorExtensions.x-sdk-go-type}}{{^vendorExtensions.x-sdk-go-type}}{{#lambdas.GOspecificList}} {{name}} | {{#isNullable}}{{#isString}}string{{/isString}}{{#isBoolean}}bool{{/isBoolean}}{{^isString}}{{^isBoolean}}{{{dataType}}}{{/isBoolean}}{{/isString}}{{/isNullable}}{{^isNullable}}{{{dataType}}}{{/isNullable}} | {{classname}} {{/lambdas.GOspecificList}}{{/vendorExtensions.x-sdk-go-type}} `json:"{{baseName}},omitempty"`
     {{/isPrimitiveType}}
     {{^isPrimitiveType}}
     {{#allowableValues}}

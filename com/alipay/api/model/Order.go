@@ -16,7 +16,7 @@ type Order struct {
 	Transit             *Transit     `json:"transit,omitempty"`
 	Lodging             *Lodging     `json:"lodging,omitempty"`
 	Gaming              *Gaming      `json:"gaming,omitempty"`
-	NeedDeclaration     bool         `json:"needDeclaration,omitempty"`
+	NeedDeclaration     *bool        `json:"needDeclaration,omitempty"`
 	Declaration         *Declaration `json:"declaration,omitempty"`
 	OrderType           string       `json:"orderType,omitempty"`
 	TaxCalculationId    string       `json:"taxCalculationId,omitempty"`
