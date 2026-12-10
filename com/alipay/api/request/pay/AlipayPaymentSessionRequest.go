@@ -43,6 +43,7 @@ type AlipayPaymentSessionRequest struct {
 	Subscription                *model.BillingSubscription           `json:"subscription,omitempty"`
 	AutomaticTax                *model.AutomaticTax                  `json:"automaticTax,omitempty"`
 	InvoiceCreation             *model.PaymentSessionInvoiceCreation `json:"invoiceCreation,omitempty"`
+	MerchantSubscriptionInfo    *model.MerchantSubscriptionInfo      `json:"merchantSubscriptionInfo,omitempty"`
 }
 
 func NewAlipayPaymentSessionRequest() (*request.AlipayRequest, *AlipayPaymentSessionRequest) {
