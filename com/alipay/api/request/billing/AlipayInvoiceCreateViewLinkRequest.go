@@ -6,9 +6,10 @@ import (
 )
 
 type AlipayInvoiceCreateViewLinkRequest struct {
-	InvoiceId        string `json:"invoiceId,omitempty"`
-	InvoiceRequestId string `json:"invoiceRequestId,omitempty"`
-	LinkExpiryDays   int32  `json:"linkExpiryDays,omitempty"`
+	InvoiceId         string `json:"invoiceId,omitempty"`
+	InvoiceRequestId  string `json:"invoiceRequestId,omitempty"`
+	PaymentId         string `json:"paymentId,omitempty"`
+	LinkExpiryMinutes *int32 `json:"linkExpiryMinutes,omitempty"`
 }
 
 func NewAlipayInvoiceCreateViewLinkRequest() (*request.AlipayRequest, *AlipayInvoiceCreateViewLinkRequest) {
