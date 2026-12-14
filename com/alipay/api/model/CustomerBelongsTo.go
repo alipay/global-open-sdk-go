@@ -33,4 +33,6 @@ const (
 	CustomerBelongsTo_EASYPAISA                       CustomerBelongsTo = "EASYPAISA"
 	CustomerBelongsTo_DIRECTDEBIT_YAPILY              CustomerBelongsTo = "DIRECTDEBIT_YAPILY"
 	CustomerBelongsTo_ANTOM_BIZ_ACCOUNT               CustomerBelongsTo = "ANTOM_BIZ_ACCOUNT"
+	CustomerBelongsTo_WECHATPAY                       CustomerBelongsTo = "WECHATPAY"
+	CustomerBelongsTo_WECHATPAY_HK                    CustomerBelongsTo = "WECHATPAY_HK"
 )
