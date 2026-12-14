@@ -40,6 +40,7 @@ type AlipayPayRequest struct {
 	Locale                   string                          `json:"locale,omitempty"`
 	InvoiceCreation          *model.PayInvoiceCreation       `json:"invoiceCreation,omitempty"`
 	MerchantSubscriptionInfo *model.MerchantSubscriptionInfo `json:"merchantSubscriptionInfo,omitempty"`
+	Subscription             *model.InlinePaySubscription    `json:"subscription,omitempty"`
 }
 
 func NewAlipayPayRequest() (*request.AlipayRequest, *AlipayPayRequest) {
