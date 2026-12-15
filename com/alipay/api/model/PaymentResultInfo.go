@@ -1,6 +1,7 @@
 package model
 
 type PaymentResultInfo struct {
+	// Fingerprint is stable for the same card and merchant: 64 lowercase hexadecimal characters. Returned on success when card details are available; otherwise omitted, never null.
 	Fingerprint                       string         `json:"fingerprint,omitempty"`
 	IssuerName                        string         `json:"issuerName,omitempty"`
 	RefusalCodeRaw                    string         `json:"refusalCodeRaw,omitempty"`
