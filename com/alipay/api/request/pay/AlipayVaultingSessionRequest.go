@@ -13,6 +13,7 @@ type AlipayVaultingSessionRequest struct {
 	MerchantRegion          string         `json:"merchantRegion,omitempty"`
 	Is3DSAuthentication     bool           `json:"is3DSAuthentication,omitempty"`
 	PaymentMethodMetaData   map[string]any `json:"paymentMethodMetaData,omitempty"`
+	ProductScene            string         `json:"productScene,omitempty"`
 }
 
 func NewAlipayVaultingSessionRequest() (*request.AlipayRequest, *AlipayVaultingSessionRequest) {

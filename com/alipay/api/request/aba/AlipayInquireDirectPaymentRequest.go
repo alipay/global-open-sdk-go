@@ -6,8 +6,9 @@ import (
 )
 
 type AlipayInquireDirectPaymentRequest struct {
-	PaymentId        string `json:"paymentId,omitempty"`
-	PaymentRequestId string `json:"paymentRequestId,omitempty"`
+	PaymentId         string `json:"paymentId,omitempty"`
+	PaymentRequestId  string `json:"paymentRequestId,omitempty"`
+	MerchantAccountId string `json:"merchantAccountId,omitempty"`
 }
 
 func NewAlipayInquireDirectPaymentRequest() (*request.AlipayRequest, *AlipayInquireDirectPaymentRequest) {

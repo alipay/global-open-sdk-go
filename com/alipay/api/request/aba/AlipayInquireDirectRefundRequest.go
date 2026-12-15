@@ -6,8 +6,9 @@ import (
 )
 
 type AlipayInquireDirectRefundRequest struct {
-	RefundId        string `json:"refundId,omitempty"`
-	RefundRequestId string `json:"refundRequestId,omitempty"`
+	RefundId          string `json:"refundId,omitempty"`
+	RefundRequestId   string `json:"refundRequestId,omitempty"`
+	MerchantAccountId string `json:"merchantAccountId,omitempty"`
 }
 
 func NewAlipayInquireDirectRefundRequest() (*request.AlipayRequest, *AlipayInquireDirectRefundRequest) {
