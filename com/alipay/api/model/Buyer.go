@@ -17,4 +17,5 @@ type Buyer struct {
 	DateOfFirstPaidPurchase string        `json:"dateOfFirstPaidPurchase,omitempty"`
 	TaxIds                  []*BuyerTaxId `json:"taxIds,omitempty"`
 	BusinessAddress         *Address      `json:"businessAddress,omitempty"`
+	BillingCustomerId       string        `json:"billingCustomerId,omitempty"`
 }
