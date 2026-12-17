@@ -1,0 +1,25 @@
+com/alipay/api/model/MerchantSubscriptionInfo.go
+  s_1a2e2f85281c70::t_eba3dde97e1f7d 1-5
+com/alipay/api/request/billing/AlipayInvoiceCreateViewLinkRequest.go
+  s_1a2e2f85281c70::t_d4af992bf574c7 9-12
+com/alipay/api/request/pay/AlipayPayRequest.go
+  s_1a2e2f85281c70::t_97be3a650e0031 10-42
+com/alipay/api/request/pay/AlipayPaymentSessionRequest.go
+  s_1a2e2f85281c70::t_777f7479f6102f 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f7eaa07b111b31009cdc46fde048b587e5c1a82a",
+  "prompts": {},
+  "sessions": {
+    "s_1a2e2f85281c70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25f46-d04c-7ee1-a66f-8a2277c1dfa7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
