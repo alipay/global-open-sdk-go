@@ -1,0 +1,21 @@
+README.md
+  s_39eb002e3e2e62::t_6bfa8a6681b79e 3
+com/alipay/api/sdk_version.go
+  s_39eb002e3e2e62::t_a1f7dc2e1b1baa 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0a3e75c3bddc78b80e7a10162e2f0825e924611b",
+  "prompts": {},
+  "sessions": {
+    "s_39eb002e3e2e62": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27c8b-a300-7c81-9f74-e25f805dd69d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
