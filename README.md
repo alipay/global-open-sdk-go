@@ -1,6 +1,6 @@
 # Antom SDK for Go
 
-Latest release: **1.5.9**
+Latest release: **1.5.10**
 
 ## Installation
 
