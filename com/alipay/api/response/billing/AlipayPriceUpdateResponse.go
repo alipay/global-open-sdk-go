@@ -21,7 +21,7 @@ type AlipayPriceUpdateResponse struct {
 	IncludedQuantity int64                    `json:"includedQuantity,omitempty"`
 	TiersMode        string                   `json:"tiersMode,omitempty"`
 	Tiers            []*model.Tier            `json:"tiers,omitempty"`
-	Metadata         string                   `json:"metadata,omitempty"`
+	Metadata         map[string]interface{}   `json:"metadata,omitempty"`
 	CreatedAt        string                   `json:"createdAt,omitempty"`
 	DeactivatedAt    string                   `json:"deactivatedAt,omitempty"`
 	UpdatedAt        string                   `json:"updatedAt,omitempty"`
