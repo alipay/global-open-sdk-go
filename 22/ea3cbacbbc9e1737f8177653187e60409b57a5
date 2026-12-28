@@ -1,0 +1,23 @@
+com/alipay/api/model/BatchPaymentOrder.go
+  s_93f332076616bc::t_b48d64c1b5ff46 1-11
+com/alipay/api/request/pay/AlipayBatchCreatePaymentSessionRequest.go
+  s_93f332076616bc::t_7ba380a046ae10 1-29
+com/alipay/api/response/pay/AlipayBatchCreatePaymentSessionResponse.go
+  s_93f332076616bc::t_dd03e340355f56 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "22ea3cbacbbc9e1737f8177653187e60409b57a5",
+  "prompts": {},
+  "sessions": {
+    "s_93f332076616bc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bad0-4620-76d1-9c57-da99df60ce04",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
