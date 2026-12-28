@@ -1,0 +1,35 @@
+com/alipay/api/model/AccountRiskCustomer.go
+  s_d3d3450b07fecf::t_9f5d800466c198 1-9
+com/alipay/api/model/AccountRiskEnv.go
+  s_d3d3450b07fecf::t_be5f96c9f72fa5 1-7
+com/alipay/api/model/AccountRiskSignal.go
+  s_d3d3450b07fecf::t_a2fd76c97f0624 1-7
+com/alipay/api/model/MerchantSubscriptionInfo.go
+  s_d3d3450b07fecf::t_88d4d5f43d98dc 4-8
+com/alipay/api/request/risk/AlipayRiskAccountDecideRequest.go
+  s_d3d3450b07fecf::t_faaca9b384ad12 1-24
+com/alipay/api/request/risk/AlipayRiskSendAccountResultRequest.go
+  s_d3d3450b07fecf::t_d47ea97211fc5d 1-21
+com/alipay/api/response/risk/AlipayRiskAccountDecideResponse.go
+  s_d3d3450b07fecf::t_6cdd342954a173 1-13
+com/alipay/api/response/risk/AlipayRiskSendAccountResultResponse.go
+  s_d3d3450b07fecf::t_4154faaf06752b 1-11
+com/alipay/api/response/risk/Response.go
+  s_d3d3450b07fecf::t_9a0c07181d3a91 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "93755df70c6276b12aa476e80ddc3a55181ae416",
+  "prompts": {},
+  "sessions": {
+    "s_d3d3450b07fecf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ba67-fdc1-7882-aad0-9c4228c22378",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
