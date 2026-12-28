@@ -1,0 +1,49 @@
+com/alipay/api/model/InlineCreatedSubscription.go
+  s_8c49cd90af0d19::t_f8ffc74be379e4 1-19
+com/alipay/api/model/InlineCreatedSubscriptionItem.go
+  s_8c49cd90af0d19::t_47d85e7b09a286 1-7
+com/alipay/api/model/InlinePaySubscription.go
+  s_8c49cd90af0d19::t_658a3b6ee40993 1-18
+com/alipay/api/model/InlineSubscriptionAddress.go
+  s_8c49cd90af0d19::t_55921831c2e4ca 1-10
+com/alipay/api/model/InlineSubscriptionCustomerDetails.go
+  s_8c49cd90af0d19::t_8b84e63220409e 1-6
+com/alipay/api/model/InlineSubscriptionPriceItem.go
+  s_8c49cd90af0d19::t_ae6d225408e955 1-7
+com/alipay/api/model/InlineSubscriptionTrialSettings.go
+  s_8c49cd90af0d19::t_27ecad628d0465 1-6
+com/alipay/api/model/SubscriptionRetryConfig.go
+  s_8c49cd90af0d19::t_c0e6a9ab634153 1-9
+com/alipay/api/model/SubscriptionRetryGroup.go
+  s_8c49cd90af0d19::t_edd5ed9dbd6e18 1-6
+com/alipay/api/request/billing/AlipaySubscriptionSettingsInquireRetrySettingRequest.go
+  s_8c49cd90af0d19::t_bfbffbb261a727 1-19
+com/alipay/api/request/billing/AlipaySubscriptionSettingsUpdateRetrySettingRequest.go
+  s_8c49cd90af0d19::t_4edceb45fd9b52 1-21
+com/alipay/api/request/pay/AlipayPayRequest.go
+  s_8c49cd90af0d19::t_2f045347fd4fc5 43
+com/alipay/api/response/billing/AlipaySubscriptionSettingsInquireRetrySettingResponse.go
+  s_8c49cd90af0d19::t_b6c6692c73825c 1-13
+com/alipay/api/response/billing/AlipaySubscriptionSettingsUpdateRetrySettingResponse.go
+  s_8c49cd90af0d19::t_9dbde3d34221be 1-13
+com/alipay/api/response/pay/AlipayPayResponse.go
+  s_8c49cd90af0d19::t_b770f608d4ceef 10-43
+templates/model.mustache
+  s_8c49cd90af0d19::t_0b5182419af0e8 22-25,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b6bccbeb7da92f366005d85c08339c35a1068ace",
+  "prompts": {},
+  "sessions": {
+    "s_8c49cd90af0d19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2730c-9800-7542-8a72-4bee1e644127",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+com/alipay/api/model/AgenticBindCard.go
+  s_bdd31dbf02e3f8::t_4e07588ab35cc2 1-9
+com/alipay/api/model/AgenticBindPaymentMethod.go
+  s_bdd31dbf02e3f8::t_ebe8e7ccc90881 1-6
+com/alipay/api/model/AgenticBindPaymentMethodDetail.go
+  s_bdd31dbf02e3f8::t_ca3821e515b603 1-6
+com/alipay/api/request/agentic/AlipayBindPaymentMethodRequest.go
+  s_bdd31dbf02e3f8::t_51869d9c3f3c97 1-28
+com/alipay/api/response/agentic/AlipayBindPaymentMethodResponse.go
+  s_bdd31dbf02e3f8::t_c5ef96547f60a0 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "551f8af3fecf20a8ef25954fa452b5cc5561e3fb",
+  "prompts": {},
+  "sessions": {
+    "s_bdd31dbf02e3f8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a273a2-c4e3-7f93-8e10-82ec07e5f59f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
