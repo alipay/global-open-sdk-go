@@ -1,0 +1,19 @@
+com/alipay/api/model/ErrorEvent.go
+  s_bca4cd369d03d1::t_d613d5bd73556f 4-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "d0b845a530e111ff006b5210218f6cffe3dd7edc",
+  "prompts": {},
+  "sessions": {
+    "s_bca4cd369d03d1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c5b6-2c02-71c2-8c9d-2f3824e24b59",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
