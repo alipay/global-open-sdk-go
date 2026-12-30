@@ -1,0 +1,23 @@
+com/alipay/api/model/Order.go
+  s_45271d765b5543::t_387eb367b66537 19
+com/alipay/api/request/pay/pay_declaration_json.go
+  s_45271d765b5543::t_4911b107ac19be 1-30
+templates/model.mustache
+  s_45271d765b5543::t_e7a2383fb3b9c5 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f4b3f29fc9b479a1790731fa2ab17d723bc9ff69",
+  "prompts": {},
+  "sessions": {
+    "s_45271d765b5543": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25517-7a99-7213-bbfa-56091a3dba9a",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}

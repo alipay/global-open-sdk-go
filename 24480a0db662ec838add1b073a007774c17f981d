@@ -1,0 +1,16 @@
+com/alipay/api/model/Buyer.go
+  h_1d8ed0d44d1cfd 20
+com/alipay/api/model/CardPaymentMethodDetail.go
+  h_1d8ed0d44d1cfd 19-27,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "24480a0db662ec838add1b073a007774c17f981d",
+  "prompts": {},
+  "humans": {
+    "h_1d8ed0d44d1cfd": {
+      "author": "什宜 <youhang.you@antgroup.com>"
+    }
+  }
+}
